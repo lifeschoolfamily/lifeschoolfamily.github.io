@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>I regali che non si comprano | Life School Family</title><meta name="description" content="A casa nostra i regali di Natale cominciano a metà novembre: fili intrecciati, biglietti su misura, dinosauri di Lego regalati solo in visione e focacce dal forno.">
+<link rel="icon" href="../../img/logo.png"><link rel="stylesheet" href="../../fonts/fonts.css">
+<style>
+:root{--ink:#111;--red:#E02424;--green:#008744;--blue:#4361EE;--tint:#F3F5FF;--yellow:#FFF3BF}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--tint);font-family:'Outfit',system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--ink);font-size:16px;line-height:1.45;-webkit-text-size-adjust:100%}
+h1,h2,h3,p{margin:0}
+a{color:var(--ink)}
+.strip{background:var(--yellow);border-bottom:3px solid var(--ink);padding:7px 12px;text-align:center;font-weight:700;font-size:14px}
+.strip b{color:var(--red)}
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:3px solid var(--ink)}
+.bar{max-width:720px;margin:0 auto;display:flex;align-items:center;gap:10px;padding:8px 14px}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none;min-width:0}
+.brand img.lg{height:42px}.brand img.sc{height:15px;max-width:180px}
+.menu-btn{margin-left:auto;min-height:44px;border:3px solid var(--ink);border-radius:14px;background:#fff;font:inherit;font-weight:800;font-size:15px;padding:4px 12px;box-shadow:3px 3px 0 var(--ink);display:flex;align-items:center;gap:8px;cursor:pointer}
+nav{display:none;border-top:3px solid var(--ink);background:#fff}
+nav.open{display:block}
+nav ul{list-style:none;margin:0 auto;max-width:720px;padding:10px 14px 14px;display:flex;flex-direction:column;gap:8px}
+nav a{display:block;border:2.5px solid var(--ink);border-radius:14px;padding:9px 14px;font-weight:700;text-decoration:none;background:#fff}
+nav a.here{background:var(--blue);color:#fff}
+.wrap{max-width:720px;margin:0 auto;padding:18px 14px 40px;display:flex;flex-direction:column;gap:22px}
+.card{background:#fff;border:3px solid var(--ink);border-radius:18px;padding:14px;box-shadow:4px 4px 0 var(--ink);display:flex;flex-direction:column;gap:12px}
+.tint{background:var(--tint)}.yellow{background:var(--yellow)}
+.bars{display:flex;gap:8px}.bars i{width:56px;height:10px;border:2px solid var(--ink);border-radius:999px}
+h1{font-size:24px;line-height:1.12;font-weight:800;letter-spacing:-.5px}
+h2{font-size:20px;line-height:1.15;font-weight:800}
+h3{font-size:16.5px;font-weight:800;line-height:1.2}
+.hero{display:flex;align-items:flex-end;gap:12px}
+.hero .txt{display:flex;flex-direction:column;gap:12px;flex:1}
+.hero img{width:100px;flex:0 0 auto}
+.lead{font-weight:600}
+.btn{display:flex;align-items:center;justify-content:center;min-height:50px;border:3px solid var(--ink);border-radius:16px;background:#fff;font-weight:800;font-size:17px;padding:8px 16px;text-decoration:none;text-align:center;box-shadow:4px 4px 0 var(--ink)}
+.btn.green{background:var(--green);color:#fff}.btn.blue{background:var(--blue);color:#fff}.btn.red{background:var(--red);color:#fff}
+.btn:focus-visible,nav a:focus-visible,.menu-btn:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pts{display:flex;flex-direction:column;gap:14px}
+.pt{display:flex;gap:12px;align-items:flex-start}
+.pt .dot{width:34px;height:34px;border:2.5px solid var(--ink);border-radius:999px;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.pt b{display:block;font-weight:800;line-height:1.3}
+.side{display:flex;gap:12px;align-items:flex-end}
+.side .txt{flex:1;display:flex;flex-direction:column;gap:10px}
+.side img{width:96px;flex:0 0 auto}
+.posts{display:flex;flex-direction:column;gap:10px}
+.post{display:flex;flex-direction:column;gap:2px;border:2.5px solid var(--ink);border-radius:14px;padding:10px 14px;background:#fff;text-decoration:none}
+.post small{font-size:13px;font-weight:700;color:#444}
+.post span{font-weight:800;line-height:1.25}
+.video{position:relative;aspect-ratio:16/9;border:3px solid var(--ink);border-radius:16px;overflow:hidden;background:#000}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{display:inline-flex;align-items:center;gap:8px;border:2.5px solid var(--ink);border-radius:999px;padding:6px 14px 6px 6px;font-weight:700;background:#fff;text-decoration:none;font-size:15px}
+.chip i{width:24px;height:24px;border-radius:999px;border:2px solid var(--ink)}
+.pic{display:block;width:100%;height:auto;border:3px solid var(--ink);border-radius:18px;box-shadow:4px 4px 0 var(--ink);background:#fff}
+.ph{border:3px dashed var(--ink);border-radius:16px;padding:22px 14px;text-align:center;font-weight:700;color:#555;background:#fff}
+footer{border-top:3px solid var(--ink);background:#fff}
+footer .in{max-width:720px;margin:0 auto;padding:18px 14px 28px;display:flex;flex-direction:column;gap:8px;font-size:14px}
+footer a{font-weight:700}
+@media (min-width:720px){.hero img{width:140px}h1{font-size:30px}}
+.sigla-btn{position:fixed;right:14px;bottom:14px;z-index:50;display:flex;align-items:center;gap:8px;min-height:44px;padding:6px 14px;border:3px solid var(--ink);border-radius:999px;background:var(--yellow);font:inherit;font-weight:800;font-size:15px;box-shadow:3px 3px 0 var(--ink);cursor:pointer}.sigla-btn svg{width:20px;height:20px}.sigla-btn:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+
+.crumb{font-size:15px;font-weight:700}
+.meta{font-size:14px;font-weight:700;color:#444}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.tpill{display:inline-flex;align-items:center;border:2px solid var(--ink);border-radius:999px;padding:3px 12px;font-size:13px;font-weight:800;color:#fff;text-decoration:none}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.filters button{font:inherit;font-size:14px;font-weight:800;border:2.5px solid var(--ink);border-radius:999px;padding:6px 14px;background:#fff;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:#fff}
+.plist{display:flex;flex-direction:column;gap:16px}
+.pcard{display:flex;flex-direction:column;gap:8px;text-decoration:none;color:inherit}
+.pcard h2{font-size:19px;line-height:1.2}
+.pcard p.ex{font-size:16px;color:#222}
+.more{font-weight:800;color:var(--blue)}
+article.body{font-size:17px;line-height:1.6}
+article.body > * + *{margin-top:14px}
+article.body h2{font-size:21px;margin-top:26px}
+article.body h3{font-size:18px;margin-top:22px}
+article.body h4{font-size:18px;margin-top:18px}
+article.body ul,article.body ol{padding-left:24px}
+article.body li + li{margin-top:6px}
+article.body figure{margin:18px 0}
+article.body figure img{display:block;width:100%;height:auto;border:3px solid var(--ink);border-radius:16px;background:var(--tint);min-height:60px}
+article.body hr{border:0;border-top:3px dashed var(--ink);margin:24px 0}
+.thumb{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border:3px solid var(--ink);border-radius:14px;background:var(--tint)}
+.keys{font-size:13px;color:#555}
+</style><script src="../../js/sfondi-stagionali.js?v=2"></script>
+<script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"c9c6a966b7932addea0f48c90a1e2710"})});</script>
+<link rel="canonical" href="https://lifeschoolfamily.github.io/blog/i-regali-che-non-si-comprano/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Life School Family">
+<meta property="og:locale" content="it_IT">
+<meta property="og:url" content="https://lifeschoolfamily.github.io/blog/i-regali-che-non-si-comprano/">
+<meta property="og:title" content="I regali che non si comprano | Life School Family">
+<meta property="og:description" content="A casa nostra i regali di Natale cominciano a metà novembre: fili intrecciati, biglietti su misura, dinosauri di Lego regalati solo in visione e focacce dal forno.">
+<meta property="og:image" content="https://lifeschoolfamily.github.io/blog/img/i-regali-che-non-si-comprano/condivisione.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+</head><body>
+<header><div class="bar"><a class="brand" href="../../index.html"><img class="lg" src="../../img/logo.png" alt="Logo Life School Family"><img class="sc" src="../../img/scritta.png" alt="Life School Family"></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="menu" onclick="var n=document.getElementById('menu');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰ Menu</button></div>
+<nav id="menu"><ul><li><a href="../../index.html">Home</a></li><li><a href="../../chi-sono/index.html">Chi sono</a></li><li><a href="../../materiali/index.html">Materiali</a></li><li><a href="../../libri/index.html">Libri</a></li><li><a href="../../consigliati/index.html">Consigliati</a></li><li><a href="../../materiali-omaggio/index.html">Materiali omaggio</a></li><li><a class="here" href="../index.html">Blog</a></li><li><a href="../../tre-strade/index.html">Quiz orientamento</a></li><li><a href="../../contatti/index.html">Contatti e social</a></li></ul></nav></header>
+<main class="wrap">
+<p class="crumb"><a href="../index.html">← Tutti gli articoli</a></p>
+<section class="card">
+  <div class="pills"><a class="tpill" style="background:#C2185B" href="../../blog/index.html#famiglia">Vita di famiglia</a></div>
+  <h1 style="font-size:26px">I regali che non si comprano</h1>
+  <p class="meta">7 dicembre 2026 · Mary di Life School Family</p>
+</section>
+<section class="card"><article class="body">
+<p>Il mio mazzo di chiavi ha più portachiavi che chiavi.</p>
+<p>Li ha fatti tutti Beatrice, con gli scoubidou, quei fili di plastica colorata che si intrecciano fino a diventare un cordoncino. Ogni volta che ne arriva uno nuovo lo aggancio insieme agli altri, e il mazzo cresce. Le chiavi, invece, sono sempre le stesse.</p>
+<p>Poi c'è il mio armadio. Ce l'ho pieno di biglietti.</p>
+<p>Se qualcuno mi chiedesse quali sono i regali più belli che ho ricevuto dai miei figli, dovrei tirare fuori le chiavi di casa e aprire quell'armadio. Dentro non c'è niente che venga da un negozio.</p>
+<figure><img alt="Una mamma sorridente mostra un mazzo di chiavi carico di portachiavi colorati di fili intrecciati; dietro di lei un armadio aperto con i ripiani pieni di biglietti fatti a mano" loading="lazy" width="1400" height="788" src="../img/i-regali-che-non-si-comprano/chiavi.webp"/></figure>
+<h2>A metà novembre si comincia</h2>
+<p>A casa nostra i regali di Natale partono presto. A metà novembre, quando alle feste manca ancora più di un mese, Beatrice è già al lavoro: prepara i regali per gli amici e per i parenti.</p>
+<p>Le sue passioni sono due, gli scoubidou e la penna 3D. Con i fili fa portachiavi, braccialetti e stimmer, che sono quegli oggetti piccoli da tenere in mano e rigirare tra le dita, quando le mani hanno bisogno di avere qualcosa da fare.</p>
+<p>E li personalizza. Non ne prepara dieci uguali da distribuire in giro: ogni pezzo è pensato per la persona che lo riceverà.</p>
+<p>È per questo che comincia a metà novembre. Un regalo comprato si può sistemare in un pomeriggio. Un regalo intrecciato a mano, moltiplicato per tutti gli amici e per tutti i parenti, ha bisogno di settimane. Lei lo sa, e quelle settimane se le prende.</p>
+<p>A me, di tutta la faccenda, colpisce proprio il tempo. Per un mese abbondante, mentre intreccia, Beatrice ha in testa le persone a cui vuole bene, una alla volta. Chi riceve il braccialetto vede il braccialetto. Io, che la guardo lavorare, vedo tutte le ore che ci stanno dentro.</p>
+<figure><img alt="Una ragazza alla scrivania intreccia fili colorati: sul tavolo rocchetti, portachiavi e braccialetti finiti e una penna 3D; fuori dalla finestra gli alberi d&#x27;autunno, e la gatta che dorme sul letto" loading="lazy" width="1400" height="788" src="../img/i-regali-che-non-si-comprano/scoubidou.webp"/></figure>
+<h2>Ginevra e le sue indagini</h2>
+<p>Ginevra ha scoperto Canva, e da quel momento fa dei biglietti stupendi.</p>
+<p>La regola dei suoi biglietti è semplice: dentro ci deve essere tutto quello che piace a chi lo riceve. Gatti, unicorni, panda, e via così. Se una persona ama tre cose che tra loro non c'entrano niente, sul biglietto ci finiscono tutte e tre.</p>
+<p>E quando non sa che cosa piace a qualcuno, si informa. Prima fa le sue indagini, e solo dopo si mette a comporre.</p>
+<p>Ai biglietti aggiunge braccialetti e collane, fatti con gli elastici e le perline, oppure con il cotone intrecciato.</p>
+<p>Di un biglietto così, quello che ti resta addosso è la sensazione di essere conosciuta. Lo apri, ci trovi dentro il tuo animale preferito, e capisci che qualcuno ha pensato a te con precisione: proprio a te, e non a una persona qualunque a cui fare gli auguri. Credo sia il motivo per cui non riesco a buttarne via nemmeno uno, e il mio armadio è nello stato che ti dicevo.</p>
+<figure><img alt="Una bambina al computer compone un biglietto con un gatto, un unicorno e un panda, mentre la famiglia guarda sorridendo; sul tavolo ciotole di perline e braccialetti" loading="lazy" width="1400" height="788" src="../img/i-regali-che-non-si-comprano/biglietti.webp"/></figure>
+<h2>I dinosauri che si regalano in visione</h2>
+<p>Poi c'è Federico, e qui la faccenda si complica.</p>
+<p>In casa nostra esiste una categoria di Lego che chiamiamo "senza casa". Sono i pezzi di cui non sappiamo più dire a quale set appartengano: la loro scatola l'hanno persa da un pezzo, e ormai vivono tutti insieme.</p>
+<p>Federico costruisce con quelli. Di solito ne escono dinosauri, e di solito hanno tantissimi denti. Non ce n'è uno uguale all'altro, perché ognuno dipende dai pezzi che quel giorno si lasciano trovare. Dei suoi dinosauri ti ho già raccontato: è capace di parlarne per ore, anche con gli sconosciuti in spiaggia. Ecco, quei dinosauri lui li regala.</p>
+<p>Solo che li regala in visione.</p>
+<p>Funziona così: il dinosauro è tuo, te lo fa vedere, e lo puoi ammirare quanto vuoi. Però i Lego non escono di casa. Quindi il tuo regalo resta da noi. Il tutto succede tra le risate generali.</p>
+<p>Ci ho pensato, a questo regalo che non si può portare via, e mi sono accorta che ha una sua logica. Quello che Federico ti regala è il fatto di averlo costruito per te, e di fartelo vedere. Il dinosauro resta a casa nostra, e il pensiero te lo porti via tu. Ha anche un vantaggio pratico: a casa tua non prende polvere.</p>
+<figure><img alt="Un bambino mostra fiero un dinosauro di mattoncini colorati con la bocca piena di denti; la famiglia lo guarda ridendo, davanti a una scatola di mattoncini sfusi" loading="lazy" width="1400" height="788" src="../img/i-regali-che-non-si-comprano/dinosauro.webp"/></figure>
+<h2>E poi c'è il forno</h2>
+<p>Del nostro forno, che a dicembre è sempre acceso, ti ho già raccontato. Non ti ho ancora detto che una parte di quello che sforniamo non è per noi.</p>
+<p>Da sempre prepariamo in casa cose da regalare: biscotti, torte, focacce. Le regaliamo a tutti. E le facciamo insieme, dall'impasto fino al pacchetto, perché da noi anche impacchettare è un lavoro che si fa in gruppo.</p>
+<p>Una focaccia regalata dura poco, ed è giusto così. Non finirà appesa a un mazzo di chiavi e non riempirà nessun armadio. Chi la riceve la mangia, e il regalo è finito lì. Però dentro c'era il tempo di tutta la nostra famiglia, con le mani nella stessa farina, e mi piace pensare che un po' si senta.</p>
+<figure><img alt="La famiglia in cucina a dicembre impacchetta biscotti, una torta e una focaccia in sacchetti e scatole con nastri; il forno è acceso e il cane è accucciato lì vicino" loading="lazy" width="1400" height="788" src="../img/i-regali-che-non-si-comprano/forno.webp"/></figure>
+<h2>Quello che c'è dentro</h2>
+<p>Te lo dico chiaro: non ho niente contro i regali comprati. Li facciamo anche noi.</p>
+<p>Però, quando guardo quelli che nascono in casa nostra, vedo che hanno una cosa in comune, e non è il risparmio. Dentro ognuno c'è del tempo passato a pensare a una persona precisa. Beatrice ci mette le settimane. Ginevra ci mette le domande. Federico ci mette i pezzi che non avevano più un posto, e un posto glielo trova lui. Tutti insieme ci mettiamo il forno.</p>
+<p>Un po' credo che l'abbiano respirato in casa. I materiali con cui studiano li preparo io, uno per uno, pensando a chi li dovrà usare. Da noi una cosa fatta apposta per qualcuno è la normalità, e loro hanno semplicemente continuato per conto proprio.</p>
+<p>Qualcuno potrebbe chiedermi dove sia la scuola in tutto questo, visto che a casa nostra la scuola la faccio io. Io la vedo dappertutto. Per intrecciare un filo servono pazienza e precisione. Per comporre un biglietto bisogna scegliere, mettere in ordine e far stare tutto in una pagina. Per una focaccia si pesa, si misura e si aspetta.</p>
+<p>Ma soprattutto, per fare un regalo a qualcuno bisogna prima fermarsi a guardarlo, e chiedersi che cosa lo farebbe contento. Tra tutte le cose che i miei figli imparano, questa è una di quelle a cui tengo di più. E sui libri non c'è: si impara facendo, un portachiavi alla volta.</p>
+<p>Io intanto continuo ad agganciare portachiavi a un mazzo di chiavi che ormai, per trovarlo in borsa, mi basta ascoltare.</p>
+<p>La domanda di oggi: qual è il regalo fatto a mano che non sei mai riuscita, o riuscito, a buttare via?</p>
+<p>A presto!</p>
+</article>
+</section>
+<div class="posts"><a class="post" href="../il-nostro-avvento/index.html"><small>Articolo precedente</small><span>Il nostro Avvento: un forno acceso, un cartellone e nessun miracolo</span></a></div>
+<a class="btn blue" href="../index.html">Tutti gli articoli</a>
+</main>
+<footer><div class="in"><p>© 2026 Life School Family. Tutti i diritti riservati.</p><p>Risorse create da Life School Family: diffondi il piacere di imparare, non il file.</p><p><a href="mailto:lifeschoolfamily.shop@gmail.com">lifeschoolfamily.shop@gmail.com</a> · <a href="https://lifeschoolfamily.github.io/privacy/">Privacy</a></p></div></footer>
+<script src="../../js/voce.js?v=5" data-pagina="blog" data-audio="i-regali-che-non-si-comprano" data-base="../../audio/blog/" defer></script>
+<script src="../../js/commenti.js?v=7" defer></script>
+</body></html>
