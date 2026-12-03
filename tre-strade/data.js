@@ -30,7 +30,7 @@ LSF.areas = {
     about: "Ti piace ragionare, fare ipotesi, controllare se tornano. Un problema difficile per te è una sfida, non una punizione. Ti trovi bene dove c'è da capire come funziona il mondo.",
     schools: [
       ["L", "Se impari meglio sui libri", "liceo scientifico. Tanta matematica e fisica, insieme a latino e filosofia."],
-      ["M", "Se ti piace metà teoria e metà pratica", "liceo scientifico scienze applicate, con più laboratorio e informatica. Oppure liceo tecnologico (ex istituto tecnico) di chimica e biotecnologie."],
+      ["M", "Se ti piace metà teoria e metà pratica", "liceo scientifico scienze applicate, con più laboratorio e informatica. Oppure liceo tecnologico (ex istituto tecnico) di chimica, materiali e biotecnologie."],
       ["F", "Se impari facendo", "liceo professionale (ex istituto professionale) per la gestione delle acque e dell'ambiente. Analisi e controlli sul campo."]
     ],
     tryit: "Scegli una domanda che ti gira in testa e cerca la risposta in tre posti diversi. Dicono tutti la stessa cosa?",
@@ -95,7 +95,7 @@ LSF.areas = {
     about: "Ti piace capire le persone e farti capire. Le lingue per te non sono una materia: sono un modo per arrivare dappertutto. Ti trovi bene quando c'è da comunicare, viaggiare, mettere in contatto.",
     schools: [
       ["L", "Se impari meglio sui libri", "liceo linguistico. Tre lingue straniere, letteratura e cultura."],
-      ["M", "Se ti piace metà teoria e metà pratica", "liceo tecnologico (ex istituto tecnico) a indirizzo turismo, oppure relazioni internazionali per il marketing. Lingue insieme a economia."],
+      ["M", "Se ti piace metà teoria e metà pratica", "liceo tecnologico (ex istituto tecnico) per il turismo e i beni culturali e ambientali, oppure per l'amministrazione, la finanza e il marketing. Lingue insieme a economia."],
       ["F", "Se impari facendo", "liceo professionale (ex istituto professionale) per l'ospitalità alberghiera, settore accoglienza. Lingue usate ogni giorno con le persone."]
     ],
     tryit: "Guarda un episodio della tua serie preferita in lingua originale, con i sottotitoli. Poi chiediti: mi è piaciuto, o mi ha stancato?",
@@ -135,7 +135,7 @@ LSF.areas = {
     about: "Sai ascoltare. Ti trovi bene con chi è più piccolo, con le persone anziane, con chi ha bisogno. Un lavoro senza persone intorno ti sembrerebbe vuoto.",
     schools: [
       ["L", "Se impari meglio sui libri", "liceo delle scienze umane. Psicologia, pedagogia e sociologia."],
-      ["M", "Se ti piace metà teoria e metà pratica", "liceo tecnologico (ex istituto tecnico) di chimica e biotecnologie, nel percorso sanitario."],
+      ["M", "Se ti piace metà teoria e metà pratica", "liceo tecnologico (ex istituto tecnico) di chimica, materiali e biotecnologie, nel percorso sanitario."],
       ["F", "Se impari facendo", "liceo professionale (ex istituto professionale) per la sanità e l'assistenza sociale. Oppure i percorsi per ottico e odontotecnico."]
     ],
     tryit: "Aiuta qualcuno più piccolo a fare i compiti, per mezz'ora. Com'è andata, per voi due?",
@@ -161,7 +161,7 @@ LSF.areas = {
     about: "Ti piace preparare, assaggiare, servire. Hai cura dei dettagli, e ti dà soddisfazione vedere le persone contente di quello che hai fatto.",
     schools: [
       ["L", "Se ti interessa il cibo come scienza", "liceo tecnologico (ex istituto tecnico) agrario, per la parte agroalimentare."],
-      ["M", "Se ti piace metà teoria e metà pratica", "liceo tecnologico (ex istituto tecnico) del turismo. Lingue, territorio e ospitalità."],
+      ["M", "Se ti piace metà teoria e metà pratica", "liceo tecnologico (ex istituto tecnico) per il turismo e i beni culturali e ambientali. Lingue, territorio e ospitalità."],
       ["F", "Se impari facendo", "liceo professionale (ex istituto professionale) di enogastronomia e ospitalità alberghiera. Cucina, pasticceria, sala e accoglienza. Ci sono anche percorsi regionali di tre anni."]
     ],
     tryit: "Prepara una cena intera per la tua famiglia, dalla spesa al tavolo. Cosa ti è piaciuto di più?",
