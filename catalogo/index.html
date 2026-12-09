@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Il catalogo LSF: materiali didattici per primaria e medie | Life School Family</title><meta name="description" content="Il catalogo di Life School Family: lapbook, mappe, schede e kit per infanzia, primaria e medie. Cerca per classe, materia, tipo e festa. Ci sono anche materiali gratis.">
+<link rel="icon" href="../img/logo.png"><link rel="stylesheet" href="../fonts/fonts.css">
+<style>
+:root{--ink:#111;--red:#E02424;--green:#008744;--blue:#4361EE;--tint:#F3F5FF;--yellow:#FFF3BF}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--tint);font-family:'Outfit',system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--ink);font-size:16px;line-height:1.45;-webkit-text-size-adjust:100%}
+h1,h2,h3,p{margin:0}a{color:var(--ink)}
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:3px solid var(--ink)}
+.bar{max-width:720px;margin:0 auto;display:flex;align-items:center;gap:10px;padding:8px 14px}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none;min-width:0}
+.brand img.lg{height:42px}.brand img.sc{height:15px;max-width:180px}
+.menu-btn{margin-left:auto;min-height:44px;border:3px solid var(--ink);border-radius:14px;background:#fff;font:inherit;font-weight:800;font-size:15px;padding:4px 12px;box-shadow:3px 3px 0 var(--ink);display:flex;align-items:center;gap:8px;cursor:pointer}
+nav{display:none;border-top:3px solid var(--ink);background:#fff}nav.open{display:block}
+nav ul{list-style:none;margin:0 auto;max-width:720px;padding:10px 14px 14px;display:flex;flex-direction:column;gap:8px}
+nav a{display:block;border:2.5px solid var(--ink);border-radius:14px;padding:9px 14px;font-weight:700;text-decoration:none;background:#fff}
+nav a.here{background:var(--blue);color:#fff}
+.wrap{max-width:720px;margin:0 auto;padding:18px 14px 40px;display:flex;flex-direction:column;gap:22px}
+.card{background:#fff;border:3px solid var(--ink);border-radius:18px;padding:14px;box-shadow:4px 4px 0 var(--ink);display:flex;flex-direction:column;gap:12px}
+.yellow{background:var(--yellow)}
+.bars{display:flex;gap:8px}.bars i{width:56px;height:10px;border:2px solid var(--ink);border-radius:999px}
+h1{font-size:24px;line-height:1.12;font-weight:800;letter-spacing:-.5px}
+h2{font-size:20px;line-height:1.15;font-weight:800}
+h3{font-size:15px;font-weight:800;line-height:1.25}
+.lead{font-weight:600;font-size:17px}
+.side{display:flex;gap:12px;align-items:flex-end}.side .txt{flex:1;display:flex;flex-direction:column;gap:10px}.side img{width:96px;flex:0 0 auto}
+.btn{display:flex;align-items:center;justify-content:center;min-height:50px;border:3px solid var(--ink);border-radius:16px;background:#fff;font-weight:800;font-size:17px;padding:8px 16px;text-decoration:none;text-align:center;box-shadow:4px 4px 0 var(--ink)}
+.btn.green{background:var(--green);color:#fff}.btn.blue{background:var(--blue);color:#fff}.btn.red{background:var(--red);color:#fff}
+.btn:focus-visible,nav a:focus-visible,.menu-btn:focus-visible,.prod:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.btns{display:flex;flex-direction:column;gap:12px}
+.crumb{font-size:15px;font-weight:700}.crumb a{font-weight:800}
+.pills{display:flex;flex-wrap:wrap;gap:6px}
+.pill{display:inline-flex;align-items:center;border:2px solid var(--ink);border-radius:999px;padding:3px 11px;font-size:13px;font-weight:800;background:#fff}
+.pill.free{background:var(--green);color:#fff}
+.cover{display:block;width:100%;max-width:340px;margin:0 auto;height:auto;border:3px solid var(--ink);border-radius:16px;box-shadow:4px 4px 0 var(--ink);background:#fff}
+.body{font-size:17px;line-height:1.6;display:flex;flex-direction:column;gap:12px}
+.body ul{margin:0;padding-left:22px}.body li+li{margin-top:6px}
+.video{position:relative;aspect-ratio:16/9;border:3px solid var(--ink);border-radius:16px;overflow:hidden;background:#000}
+.video.short{aspect-ratio:9/16;max-width:320px;margin:0 auto;width:100%}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.small{font-size:14px;color:#333}
+.search{width:100%;font:inherit;font-size:17px;border:3px solid var(--ink);border-radius:14px;padding:12px 14px;background:#fff}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.fgrid label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:800}
+.fgrid select{font:inherit;font-size:15px;font-weight:700;border:2.5px solid var(--ink);border-radius:12px;padding:9px 10px;background:#fff;color:var(--ink);min-height:44px}
+.tools{display:flex;flex-direction:column;gap:10px}
+.row2{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.toggle{font:inherit;font-size:14px;font-weight:800;border:2.5px solid var(--ink);border-radius:999px;padding:7px 14px;background:#fff;cursor:pointer;min-height:40px}
+.toggle[aria-pressed=true]{background:var(--green);color:#fff}
+.reset{font:inherit;font-size:14px;font-weight:800;background:none;border:0;text-decoration:underline;cursor:pointer;padding:6px}
+.count{font-size:14px;font-weight:700;color:#444}
+.pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(min-width:640px){.pgrid{grid-template-columns:repeat(3,minmax(0,1fr))}.fgrid{grid-template-columns:repeat(4,1fr)}}
+.prod{position:relative;background:#fff;border:3px solid var(--ink);border-radius:18px;box-shadow:4px 4px 0 var(--ink);padding:10px;display:flex;flex-direction:column;gap:8px;text-decoration:none;color:inherit}
+.prod img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top;border:2px solid var(--ink);border-radius:12px;background:#fff}
+.prod img.wide{object-fit:contain;object-position:center}
+.prod .k{font-size:12px;font-weight:700;color:#444}
+.prod .go{display:block;margin-top:auto;text-align:center;background:var(--blue);color:#fff;border:2.5px solid var(--ink);border-radius:12px;padding:8px;font-weight:800;font-size:14px;box-shadow:2px 2px 0 var(--ink)}
+.prod .go.free{background:var(--green)}
+.tag{position:absolute;top:16px;left:16px;font-size:11px;font-weight:800;border:2px solid var(--ink);border-radius:999px;padding:2px 8px;background:var(--green);color:#fff}
+.empty{border:3px dashed var(--ink);border-radius:16px;padding:22px 14px;text-align:center;font-weight:700;background:#fff}
+footer{border-top:3px solid var(--ink);background:#fff}
+footer .in{max-width:720px;margin:0 auto;padding:18px 14px 28px;display:flex;flex-direction:column;gap:8px;font-size:14px}footer a{font-weight:700}
+@media (min-width:720px){h1{font-size:30px}.side img{width:130px}}
+</style><script src="../js/sfondi-stagionali.js?v=2"></script>
+<script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"c9c6a966b7932addea0f48c90a1e2710"})});</script>
+<link rel="canonical" href="https://lifeschoolfamily.github.io/catalogo/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Life School Family"><meta property="og:locale" content="it_IT">
+<meta property="og:url" content="https://lifeschoolfamily.github.io/catalogo/"><meta property="og:title" content="Il catalogo LSF: materiali didattici per primaria e medie | Life School Family"><meta property="og:description" content="Il catalogo di Life School Family: lapbook, mappe, schede e kit per infanzia, primaria e medie. Cerca per classe, materia, tipo e festa. Ci sono anche materiali gratis.">
+<meta property="og:image" content="https://lifeschoolfamily.github.io/img/condivisione.jpg"><meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header><div class="bar"><a class="brand" href="../index.html"><img class="lg" src="../img/logo.png" alt="Logo Life School Family"><img class="sc" src="../img/scritta.png" alt="Life School Family"></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="menu" onclick="var n=document.getElementById('menu');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰ Menu</button></div>
+<nav id="menu"><ul><li><a href="../index.html">Home</a></li><li><a href="../chi-sono/index.html">Chi sono</a></li><li><a href="../materiali/index.html">Materiali</a></li><li><a href="../catalogo/index.html" class="here">Il catalogo LSF</a></li><li><a href="../libri/index.html">Libri</a></li><li><a href="../consigliati/index.html">Consigliati</a></li><li><a href="../materiali-omaggio/index.html">Materiali omaggio</a></li><li><a href="../blog/index.html">Blog</a></li><li><a href="https://lifeschoolfamily.github.io/tre-strade/">Quiz orientamento</a></li><li><a href="../contatti/index.html">Contatti e social</a></li></ul></nav></header>
+<main class="wrap">
+<section class="card">
+  <div class="bars" aria-hidden="true"><i style="background:#FF3131"></i><i style="background:#00BF63"></i><i style="background:#5170FF"></i></div>
+  <div class="side"><div class="txt"><h1>Il catalogo LSF</h1><p class="lead">Tutti i materiali di Life School Family in un posto solo. Scegli la classe, la materia, il tipo o la festa, e trovi quello che ti serve.</p></div>
+  <img src="../img/indica-busto.webp?v=2" alt=""></div>
+  <p class="small">Quelli con l'etichetta verde sono gratis: li ricevi con la newsletter.</p>
+</section>
+<section class="tools">
+  <input class="search" id="q" type="search" placeholder="Cerca un materiale…" aria-label="Cerca un materiale">
+  <div class="fgrid"><label>Scuola e classe<select id="f"><option value="">Tutte</option><option value="p35">Primaria 3ª-5ª</option></select></label><label>Materia<select id="m"><option value="">Tutte</option><option value="storia">Storia</option></select></label><label>Tipo<select id="y"><option value="">Tutte</option><option value="lapbook">Lapbook</option></select></label><label>Feste e stagioni<select id="e"><option value="">Tutte</option></select></label></div>
+  <div class="row2"><button type="button" class="toggle" id="g" aria-pressed="false">Solo gratis</button><button type="button" class="reset" id="x">Togli i filtri</button></div>
+  <p class="count" id="n" aria-live="polite"></p>
+</section>
+<div class="pgrid" id="pg"></div>
+<section class="card yellow">
+  <p><b>Cerchi tutto quello che c'è in vendita?</b></p>
+  <p>Tutti i materiali di Life School Family stanno anche sulle due piattaforme.</p>
+  <div class="btns"><a class="btn red" href="https://eduki.com/it/autore/3412802/life-school-family-1" target="_blank" rel="noopener">Life School Family su Eduki</a><a class="btn blue" href="https://edudoro.eu/it_IT/vendors/life-school-family" target="_blank" rel="noopener">Life School Family su Edudoro</a></div>
+</section>
+<script>
+const P=[{"s": "lapbook-le-civilta-della-storia-modello-base", "t": "Le Civiltà della Storia: lapbook modello base", "i": "img/catalogo/183.webp", "c": "3ª, 4ª e 5ª primaria", "f": ["p35"], "m": ["storia"], "ml": ["Storia"], "y": "lapbook", "e": [], "g": true, "w": false, "q": "le civiltà della storia: lapbook modello base le stesse caselle per ogni civiltà. lapbook di storia gratuito da stampare: modello base da compilare per studiare qualsiasi civiltà, con linea del tempo e cartina. per la 3ª, 4ª e 5ª primaria. lapbook storia gratis civiltà"}];
+const $=id=>document.getElementById(id);const g=$('pg'),q=$('q'),n=$('n'),G=$('g');
+function esc(s){return s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c])}
+function draw(){const s=q.value.trim().toLowerCase(),f=$('f').value,m=$('m').value,y=$('y').value,e=$('e').value,gr=G.getAttribute('aria-pressed')==='true';
+const L=P.filter(p=>(!f||p.f.includes(f))&&(!m||p.m.includes(m))&&(!y||p.y===y)&&(!e||p.e.includes(e))&&(!gr||p.g)&&(!s||p.q.includes(s)));
+g.innerHTML=L.length?L.map(p=>`<a class="prod" href="${p.s}/index.html">${p.g?'<span class="tag">Gratis</span>':''}<img${p.w?' class="wide"':''} src="../${p.i}" alt="" loading="lazy"><h3>${esc(p.t)}</h3><span class="k">${esc([p.c].concat(p.ml).join(' · '))}</span><span class="go${p.g?' free':''}">Scopri</span></a>`).join(''):'<p class="empty" style="grid-column:1/-1">Qui per ora non c\'è niente. Prova a togliere un filtro.</p>';
+n.textContent=L.length+(L.length===1?' materiale':' materiali');
+const h=['f','m','y','e'].filter(k=>$(k).value).map(k=>({f:'classe',m:'materia',y:'tipo',e:'festa'})[k]+'='+$(k).value);if(gr)h.push('gratis=1');history.replaceState(null,'',h.length?'#'+h.join('&'):location.pathname);}
+(function(){const h=new URLSearchParams(location.hash.slice(1));const map={classe:'f',materia:'m',tipo:'y',festa:'e'};for(const k in map){if(h.get(k))$(map[k]).value=h.get(k)}if(h.get('gratis'))G.setAttribute('aria-pressed','true')})();
+['f','m','y','e'].forEach(k=>$(k).addEventListener('change',draw));q.addEventListener('input',draw);
+G.addEventListener('click',()=>{G.setAttribute('aria-pressed',G.getAttribute('aria-pressed')!=='true');draw()});
+$('x').addEventListener('click',()=>{['f','m','y','e'].forEach(k=>$(k).value='');q.value='';G.setAttribute('aria-pressed','false');draw()});
+draw();
+</script>
+</main>
+<footer><div class="in"><p>© 2026 Life School Family. Tutti i diritti riservati.</p><p>Risorse create da Life School Family: diffondi il piacere di imparare, non il file.</p><p><a href="mailto:lifeschoolfamily.shop@gmail.com">lifeschoolfamily.shop@gmail.com</a> · <a href="../privacy/index.html">Privacy</a></p></div></footer>
+</body></html>
