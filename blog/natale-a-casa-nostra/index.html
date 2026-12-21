@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Natale a casa nostra | Life School Family</title><meta name="description" content="Il nostro Natale: l'albero di carta velina, una vigilia con una portata per ciascuno dei ragazzi, i tortellini storti fatti con la nonna e la zia, tre regali aperti uno alla volta e il 26 con le gare in cui i grandi si fanno ridere dietro.">
+<link rel="icon" href="../../img/logo.png"><link rel="stylesheet" href="../../fonts/fonts.css">
+<style>
+:root{--ink:#111;--red:#E02424;--green:#008744;--blue:#4361EE;--tint:#F3F5FF;--yellow:#FFF3BF}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--tint);font-family:'Outfit',system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--ink);font-size:16px;line-height:1.45;-webkit-text-size-adjust:100%}
+h1,h2,h3,p{margin:0}
+a{color:var(--ink)}
+.strip{background:var(--yellow);border-bottom:3px solid var(--ink);padding:7px 12px;text-align:center;font-weight:700;font-size:14px}
+.strip b{color:var(--red)}
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:3px solid var(--ink)}
+.bar{max-width:720px;margin:0 auto;display:flex;align-items:center;gap:10px;padding:8px 14px}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none;min-width:0}
+.brand img.lg{height:42px}.brand img.sc{height:15px;max-width:180px}
+.menu-btn{margin-left:auto;min-height:44px;border:3px solid var(--ink);border-radius:14px;background:#fff;font:inherit;font-weight:800;font-size:15px;padding:4px 12px;box-shadow:3px 3px 0 var(--ink);display:flex;align-items:center;gap:8px;cursor:pointer}
+nav{display:none;border-top:3px solid var(--ink);background:#fff}
+nav.open{display:block}
+nav ul{list-style:none;margin:0 auto;max-width:720px;padding:10px 14px 14px;display:flex;flex-direction:column;gap:8px}
+nav a{display:block;border:2.5px solid var(--ink);border-radius:14px;padding:9px 14px;font-weight:700;text-decoration:none;background:#fff}
+nav a.here{background:var(--blue);color:#fff}
+.wrap{max-width:720px;margin:0 auto;padding:18px 14px 40px;display:flex;flex-direction:column;gap:22px}
+.card{background:#fff;border:3px solid var(--ink);border-radius:18px;padding:14px;box-shadow:4px 4px 0 var(--ink);display:flex;flex-direction:column;gap:12px}
+.tint{background:var(--tint)}.yellow{background:var(--yellow)}
+.bars{display:flex;gap:8px}.bars i{width:56px;height:10px;border:2px solid var(--ink);border-radius:999px}
+h1{font-size:24px;line-height:1.12;font-weight:800;letter-spacing:-.5px}
+h2{font-size:20px;line-height:1.15;font-weight:800}
+h3{font-size:16.5px;font-weight:800;line-height:1.2}
+.hero{display:flex;align-items:flex-end;gap:12px}
+.hero .txt{display:flex;flex-direction:column;gap:12px;flex:1}
+.hero img{width:100px;flex:0 0 auto}
+.lead{font-weight:600}
+.btn{display:flex;align-items:center;justify-content:center;min-height:50px;border:3px solid var(--ink);border-radius:16px;background:#fff;font-weight:800;font-size:17px;padding:8px 16px;text-decoration:none;text-align:center;box-shadow:4px 4px 0 var(--ink)}
+.btn.green{background:var(--green);color:#fff}.btn.blue{background:var(--blue);color:#fff}.btn.red{background:var(--red);color:#fff}
+.btn:focus-visible,nav a:focus-visible,.menu-btn:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pts{display:flex;flex-direction:column;gap:14px}
+.pt{display:flex;gap:12px;align-items:flex-start}
+.pt .dot{width:34px;height:34px;border:2.5px solid var(--ink);border-radius:999px;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.pt b{display:block;font-weight:800;line-height:1.3}
+.side{display:flex;gap:12px;align-items:flex-end}
+.side .txt{flex:1;display:flex;flex-direction:column;gap:10px}
+.side img{width:96px;flex:0 0 auto}
+.posts{display:flex;flex-direction:column;gap:10px}
+.post{display:flex;flex-direction:column;gap:2px;border:2.5px solid var(--ink);border-radius:14px;padding:10px 14px;background:#fff;text-decoration:none}
+.post small{font-size:13px;font-weight:700;color:#444}
+.post span{font-weight:800;line-height:1.25}
+.video{position:relative;aspect-ratio:16/9;border:3px solid var(--ink);border-radius:16px;overflow:hidden;background:#000}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{display:inline-flex;align-items:center;gap:8px;border:2.5px solid var(--ink);border-radius:999px;padding:6px 14px 6px 6px;font-weight:700;background:#fff;text-decoration:none;font-size:15px}
+.chip i{width:24px;height:24px;border-radius:999px;border:2px solid var(--ink)}
+.pic{display:block;width:100%;height:auto;border:3px solid var(--ink);border-radius:18px;box-shadow:4px 4px 0 var(--ink);background:#fff}
+.ph{border:3px dashed var(--ink);border-radius:16px;padding:22px 14px;text-align:center;font-weight:700;color:#555;background:#fff}
+footer{border-top:3px solid var(--ink);background:#fff}
+footer .in{max-width:720px;margin:0 auto;padding:18px 14px 28px;display:flex;flex-direction:column;gap:8px;font-size:14px}
+footer a{font-weight:700}
+@media (min-width:720px){.hero img{width:140px}h1{font-size:30px}}
+.sigla-btn{position:fixed;right:14px;bottom:14px;z-index:50;display:flex;align-items:center;gap:8px;min-height:44px;padding:6px 14px;border:3px solid var(--ink);border-radius:999px;background:var(--yellow);font:inherit;font-weight:800;font-size:15px;box-shadow:3px 3px 0 var(--ink);cursor:pointer}.sigla-btn svg{width:20px;height:20px}.sigla-btn:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+
+.crumb{font-size:15px;font-weight:700}
+.meta{font-size:14px;font-weight:700;color:#444}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.tpill{display:inline-flex;align-items:center;border:2px solid var(--ink);border-radius:999px;padding:3px 12px;font-size:13px;font-weight:800;color:#fff;text-decoration:none}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.filters button{font:inherit;font-size:14px;font-weight:800;border:2.5px solid var(--ink);border-radius:999px;padding:6px 14px;background:#fff;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:#fff}
+.plist{display:flex;flex-direction:column;gap:16px}
+.pcard{display:flex;flex-direction:column;gap:8px;text-decoration:none;color:inherit}
+.pcard h2{font-size:19px;line-height:1.2}
+.pcard p.ex{font-size:16px;color:#222}
+.more{font-weight:800;color:var(--blue)}
+article.body{font-size:17px;line-height:1.6}
+article.body > * + *{margin-top:14px}
+article.body h2{font-size:21px;margin-top:26px}
+article.body h3{font-size:18px;margin-top:22px}
+article.body h4{font-size:18px;margin-top:18px}
+article.body ul,article.body ol{padding-left:24px}
+article.body li + li{margin-top:6px}
+article.body figure{margin:18px 0}
+article.body figure img{display:block;width:100%;height:auto;border:3px solid var(--ink);border-radius:16px;background:var(--tint);min-height:60px}
+article.body hr{border:0;border-top:3px dashed var(--ink);margin:24px 0}
+.thumb{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border:3px solid var(--ink);border-radius:14px;background:var(--tint)}
+.keys{font-size:13px;color:#555}
+</style><script src="../../js/sfondi-stagionali.js?v=2"></script>
+<script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"c9c6a966b7932addea0f48c90a1e2710"})});</script>
+<link rel="canonical" href="https://lifeschoolfamily.github.io/blog/natale-a-casa-nostra/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Life School Family">
+<meta property="og:locale" content="it_IT">
+<meta property="og:url" content="https://lifeschoolfamily.github.io/blog/natale-a-casa-nostra/">
+<meta property="og:title" content="Natale a casa nostra | Life School Family">
+<meta property="og:description" content="Il nostro Natale: l'albero di carta velina, una vigilia con una portata per ciascuno dei ragazzi, i tortellini storti fatti con la nonna e la zia, tre regali aperti uno alla volta e il 26 con le gare in cui i grandi si fanno ridere dietro.">
+<meta property="og:image" content="https://lifeschoolfamily.github.io/blog/img/natale-a-casa-nostra/condivisione.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+</head><body>
+<header><div class="bar"><a class="brand" href="../../index.html"><img class="lg" src="../../img/logo.png" alt="Logo Life School Family"><img class="sc" src="../../img/scritta.png" alt="Life School Family"></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="menu" onclick="var n=document.getElementById('menu');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰ Menu</button></div>
+<nav id="menu"><ul><li><a href="../../index.html">Home</a></li><li><a href="../../chi-sono/index.html">Chi sono</a></li><li><a href="../../materiali/index.html">Materiali</a></li><li><a href="../../libri/index.html">Libri</a></li><li><a href="../../consigliati/index.html">Consigliati</a></li><li><a href="../../materiali-omaggio/index.html">Materiali omaggio</a></li><li><a class="here" href="../index.html">Blog</a></li><li><a href="../../tre-strade/index.html">Quiz orientamento</a></li><li><a href="../../contatti/index.html">Contatti e social</a></li></ul></nav></header>
+<main class="wrap">
+<p class="crumb"><a href="../index.html">← Tutti gli articoli</a></p>
+<section class="card">
+  <div class="pills"><a class="tpill" style="background:#C2185B" href="../../blog/index.html#famiglia">Vita di famiglia</a></div>
+  <h1 style="font-size:26px">Natale a casa nostra</h1>
+  <p class="meta">21 dicembre 2026 · Mary di Life School Family</p>
+</section>
+<section class="card"><article class="body">
+<p>Quest'anno il nostro albero è di carta velina.</p>
+<p>È attaccato alla porta finestra della cucina, perché la casa è piccola e un albero vero non ci starebbe. Ogni casa in cui abbiamo vissuto ha avuto il suo albero, e non ce n'è mai stato uno uguale all'altro. C'è stato quello enorme, quello fatto solo di lucine appese al muro, quello di cartone e quello piccolo ma dignitoso. Nessuno era perfetto, e neanche questo lo è.</p>
+<p>Va bene così. Perché il Natale, per me, siamo semplicemente noi, insieme. E intorno a quell'albero di carta ci siamo noi cinque.</p>
+<p>Nell'articolo sulle feste ti avevo promesso che della vigilia e dei regali ti avrei raccontato a parte, perché meritavano un posto tutto loro. Promessa mantenuta: oggi ti racconto il nostro Natale, dalla cena della vigilia fino al giorno dopo, quando la festa continua.</p>
+<figure><img alt="La famiglia in cucina davanti a un albero di Natale fatto di carta velina colorata, attaccato alla porta finestra" loading="lazy" width="1400" height="788" src="../img/natale-a-casa-nostra/albero.webp"/></figure>
+<h2>Una vigilia, tre portate</h2>
+<p>La vigilia, da noi, è di pesce. Fin qui niente di strano, in tante case è così.</p>
+<p>La parte che ci siamo inventati noi sta nelle portate. Sono tre, e ognuna è pensata per uno dei ragazzi.</p>
+<p>L'antipasto è di molluschi e crostacei, ed è quello di Beatrice. Il primo è la pasta ripiena, ed è quello di Ginevra. Il secondo è il pesce intero, quello che si spina da solo, lisca per lisca, ed è quello di Federico. Così almeno un piatto lo mangiano tutti, e gli altri due li assaggia chi ha voglia.</p>
+<p>Lo so che cosa si pensa di solito: a tavola si mangia quello che c'è, e chi non vuole salta il turno. È una regola che conosciamo tutti, ce l'hanno insegnata da piccoli.</p>
+<p>Però la vigilia, per me, è una sera di festa. E una festa in cui uno dei miei figli passa la cena a guardare il piatto, mentre gli altri mangiano e ridono, non è una festa. È una cena da superare. Di cene da superare ne abbiamo già avute abbastanza, te l'ho raccontato.</p>
+<p>Allora ho smesso di cercare la cena che piace a tutti, perché a casa nostra non esiste, e ho cominciato a pensare le portate una per uno. Non cucino tre cene diverse: cucino una cena sola, dove ognuno sa che a un certo punto arriverà il suo piatto, quello che gli piace davvero.</p>
+<p>E quando ognuno sa che il suo piatto arriva, a tavola ci si sta per scelta, non perché qualcuno lo chiede.</p>
+<figure><img alt="La cena della vigilia: in tavola un piatto di molluschi e crostacei, uno di pasta ripiena e un pesce intero che il bambino spina da solo; sullo sfondo la cagnolina sdraiata" loading="lazy" width="1400" height="788" src="../img/natale-a-casa-nostra/vigilia.webp"/></figure>
+<h2>I tortellini storti</h2>
+<p>Il pranzo di Natale invece è uno solo: brodo buono e tortellini.</p>
+<p>Siamo a Bologna, e qui i tortellini sono una cosa seria. Ci sono famiglie che li chiudono tutti uguali, piccoli e perfetti, come gioielli. I nostri no. I nostri sono storti.</p>
+<p>Li facciamo durante tutto il mese, la mattina, con la nonna Gio e con la zia Sonia. E li fanno soprattutto i ragazzi, ognuno con le sue mani e con i suoi tempi. Alla fine sul vassoio non ce n'è uno uguale all'altro: c'è quello grosso, quello schiacciato, quello che sembra un cappellino e quello che non sembra niente.</p>
+<p>Io li guardo, quei vassoi, e ci vedo dentro un mese di mattine. Le mani dei ragazzi accanto a quelle della nonna Gio e della zia Sonia, le chiacchiere, il tempo passato insieme senza fretta. Un tortellino perfetto lo compri in negozio. Un tortellino storto fatto da tuo figlio accanto alla sua nonna, no.</p>
+<p>E a Natale, quando arrivano in tavola nel brodo, nessuno li conta e nessuno li giudica. Si mangiano, e basta. Sono buonissimi lo stesso, anzi di più.</p>
+<p>La carne del brodo poi non si butta mai: diventa il pranzo del giorno dopo. Così il 26 nessuno deve cucinare da capo, e io mi tengo le energie per quello che viene dopo. Ci arrivo tra poco.</p>
+<figure><img alt="I tre ragazzi mostrano un vassoio di tortellini fatti in casa, tutti diversi, insieme alla nonna, alla zia, alla mamma e al papà" loading="lazy" width="1400" height="788" src="../img/natale-a-casa-nostra/tortellini.webp"/></figure>
+<h2>Tre regali, uno alla volta</h2>
+<p>La mattina di Natale da noi ci si alza presto, come tutti i giorni. La routine non va in vacanza, nemmeno il 25.</p>
+<p>Però è una mattina lenta. Molto lenta.</p>
+<p>I regali sono tre a testa. Lo so, è un numero piccolo. Ma tre è il numero che i miei figli riescono a godersi davvero. Più di così, tutto insieme, sovraccarica: troppa carta, troppi colori, troppe cose nuove in un colpo solo. E un bambino sovraccarico, la mattina di Natale, non si gode niente. Né i regali, né la festa.</p>
+<p>Allora si aprono un po' alla volta. Si apre un pacchetto, e poi ci si ferma. Si guarda quello che c'era dentro, lo si prova, se ne parla. Il secondo arriva più tardi, quando il primo ha finito di fare il suo effetto. Il terzo può aspettare anche fino a metà mattina.</p>
+<p>Ti sembrerà una cosa da niente, ma cambia tutto. Ogni regalo ha il suo momento, e chi l'ha scelto può vedere la faccia di chi lo apre. Per noi grandi è un regalo anche quello.</p>
+<p>Poi ci sono i regali fatti in casa, quelli che ti ho raccontato qualche settimana fa: gli scoubidou, i biglietti fatti su misura, i dinosauri di Lego con tantissimi denti. Anche quelli si aprono così, uno alla volta, e ognuno ha il suo applauso.</p>
+<figure><img alt="La mattina di Natale in pigiama: una bambina apre un regalo mentre i fratelli guardano, mamma e papà con le tazze in mano; la gatta dorme sul divano" loading="lazy" width="1400" height="788" src="../img/natale-a-casa-nostra/regali.webp"/></figure>
+<h2>Il 26 la festa continua</h2>
+<p>C'è una cosa che a casa nostra non finisce la sera di Natale: la festa.</p>
+<p>Il 26 la festa continua, ma in un altro modo. Si gioca. C'è la caccia al tesoro, ci sono gli scherzi, e soprattutto ci sono le gare. Gare in cui mamma, papà e gli amici grandi si fanno ridere dietro, e i ragazzi se la godono tantissimo.</p>
+<p>Le gare sono tre.</p>
+<p>La prima è spegnere le candeline con un soffio solo. Sembra facile. Non lo è, soprattutto quando le candeline sono tante e chi soffia sta già ridendo.</p>
+<p>La seconda è raccogliere le cose da bendati. Chi ha la benda deve trovare le cose a tentoni, mentre tutti gli altri guardano. Vedere un adulto che cerca a tastoni quello che un bambino troverebbe in un secondo è uno spettacolo che i miei figli non si perderebbero per niente al mondo.</p>
+<p>La terza è la mia preferita: si cucina in tre. Uno è bendato, uno ha le cuffie e uno è imbavagliato. Chi è bendato non vede, chi ha le cuffie non sente e chi è imbavagliato non può parlare. E insieme devono preparare un piatto.</p>
+<p>Pensaci un attimo. Chi vede non può dire niente. Chi può parlare non vede dove mette le mani. Chi sente non sa cosa sta succedendo sul tavolo. Per arrivare in fondo devono inventarsi un modo di capirsi. Ognuno ha qualcosa che gli manca, e il piatto si fa solo se ognuno usa quello che ha.</p>
+<p>Come viene il piatto alla fine, lo vedi da te. Di solito malissimo. E ridiamo fino alle lacrime.</p>
+<p>Io però, ogni volta, ci vedo dentro anche un'altra cosa. A casa nostra nessuno funziona come l'altro, e ognuno ha qualcosa che gli riesce benissimo e qualcosa che gli costa fatica. Ce lo diciamo da anni con una parola nata da un errore di pronuncia di Federico: siamo neurodivertenti. Siamo tutti diversi, ma il modo di divertirci lo troviamo sempre. Il 26, con un piatto venuto malissimo in mezzo al tavolo, lo troviamo anche in cucina.</p>
+<figure><img alt="La gara di cucina del 26: la mamma bendata mescola, il papà ha le cuffie e un amico ha la sciarpa sulla bocca, mentre i ragazzi ridono" loading="lazy" width="1400" height="788" src="../img/natale-a-casa-nostra/gara.webp"/></figure>
+<h2>Quello che resta</h2>
+<p>Il nostro Natale non somiglia a quello delle pubblicità. L'albero è di carta velina, alla vigilia c'è una portata per ciascuno, i tortellini sono storti, i regali sono pochi e il giorno dopo gli adulti si fanno prendere in giro con una benda sugli occhi.</p>
+<p>Però è nostro. L'abbiamo costruito un pezzo alla volta, togliendo quello che a noi non serviva e tenendo quello che ci fa stare bene. E ogni anno, quando la sera del 26 la casa torna tranquilla e i ragazzi dormono, a me restano negli occhi le mattine dei tortellini, il pesce da spinare, la benda, il piatto venuto malissimo. I regali, quasi mai.</p>
+<p>Del Capodanno, che da noi non fa paura a nessuno, ti racconto nel prossimo articolo.</p>
+<p>Buon Natale, da tutti e cinque noi.</p>
+<p>La domanda di oggi: qual è il gioco che a casa tua, durante le feste, fa ridere tutti, grandi compresi?</p>
+<p>A presto!</p>
+</article>
+</section>
+<div class="posts"><a class="post" href="../le-feste-e-i-bambini/index.html"><small>Articolo precedente</small><span>Le feste e i bambini che le reggono poco</span></a></div>
+<a class="btn blue" href="../index.html">Tutti gli articoli</a>
+</main>
+<footer><div class="in"><p>© 2026 Life School Family. Tutti i diritti riservati.</p><p>Risorse create da Life School Family: diffondi il piacere di imparare, non il file.</p><p><a href="mailto:lifeschoolfamily.shop@gmail.com">lifeschoolfamily.shop@gmail.com</a> · <a href="https://lifeschoolfamily.github.io/privacy/">Privacy</a></p></div></footer>
+<script src="../../js/voce.js?v=5" data-pagina="blog" data-audio="natale-a-casa-nostra" data-base="https://lifeschoolfamily.github.io/audio-blog-lsf/" defer></script>
+<script src="../../js/commenti.js?v=7" defer></script>
+</body></html>
