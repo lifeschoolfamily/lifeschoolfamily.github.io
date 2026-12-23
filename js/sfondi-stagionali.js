@@ -71,15 +71,49 @@
     return 'body{background-color:' + t.bg + ';background-image:url("data:image/svg+xml,' + encodeURIComponent(s) + '");background-repeat:repeat}';
   }
 
+  /* Neve che cade nel tema Natale (fino al 6 gennaio). Non blocca i click e
+     non parte per chi ha chiesto di ridurre le animazioni. */
+  function neve() {
+    if (glob.matchMedia && glob.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var c = document.createElement('canvas'), x = c.getContext('2d'), W, H, fiocchi = [], prima = 0;
+    c.id = 'neve'; c.setAttribute('aria-hidden', 'true');
+    c.style.cssText = 'position:fixed;left:0;top:0;width:100%;height:100%;pointer-events:none;z-index:9999';
+    document.body.appendChild(c);
+    function misura() {
+      var k = glob.devicePixelRatio || 1; W = c.clientWidth; H = c.clientHeight;
+      c.width = W * k; c.height = H * k; x.setTransform(k, 0, 0, k, 0, 0);
+      var n = Math.min(90, Math.round(W / 14));
+      while (fiocchi.length < n) fiocchi.push({ x: Math.random() * W, y: Math.random() * H,
+        r: 1.5 + Math.random() * 2.5, v: 18 + Math.random() * 30, f: Math.random() * 6.28 });
+      fiocchi.length = n;
+    }
+    function passo(t) {
+      var dt = Math.min(0.05, (t - prima) / 1000 || 0); prima = t;
+      x.clearRect(0, 0, W, H);
+      x.fillStyle = 'rgba(255,255,255,.95)'; x.strokeStyle = 'rgba(110,160,205,.55)'; x.lineWidth = 1;
+      fiocchi.forEach(function (p) {
+        p.y += p.v * dt; p.f += dt; p.x += Math.sin(p.f) * 12 * dt;
+        if (p.y > H + 5) { p.y = -5; p.x = Math.random() * W; }
+        x.beginPath(); x.arc(p.x, p.y, p.r, 0, 6.29); x.fill(); x.stroke();
+      });
+      glob.requestAnimationFrame(passo);
+    }
+    misura(); glob.addEventListener('resize', misura); glob.requestAnimationFrame(passo);
+  }
+
   var api = { tema: tema, pasqua: pasqua, ringraziamento: ringraziamento, temi: TEMI };
 
   if (typeof document !== 'undefined') {
     var nome = tema(new Date());
     var q = location.search.match(/[?&](?:tema|banner)=([a-z]+)/); if (q && TEMI[q[1]]) nome = q[1];
     api.oggi = nome;
+    if (nome === 'natale') {
+      if (document.body) neve(); else document.addEventListener('DOMContentLoaded', neve);
+    }
     document.documentElement.setAttribute('data-tema', nome);
     var st = document.createElement('style'); st.id = 'sfondo-stagionale'; st.textContent = sfondo(nome);
-    document.head.appendChild(st);
+    /* data-solo-neve: la pagina tiene il suo sfondo e prende solo la neve */
+    if (!document.documentElement.hasAttribute('data-solo-neve')) document.head.appendChild(st);
     /* Banner della famiglia in Home */
     api.banner = function (id, cartella) { var img = document.getElementById(id); if (img) img.src = cartella + nome + '.webp'; };
   }
